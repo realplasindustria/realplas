@@ -1,0 +1,24 @@
+REALPLAS — SITE INSTITUCIONAL PREMIUM
+
+Projeto em HTML5, CSS3 e JavaScript puro.
+Não exige npm, Node.js ou processo de build.
+
+PUBLICAÇÃO
+1. Envie o conteúdo desta pasta para a raiz da hospedagem.
+2. A hospedagem deve suportar Apache/PHP para o formulário de contato.
+3. URLs amigáveis utilizam os diretórios com index.html.
+
+WHATSAPP
+O número de WhatsApp está ativado no assets/js/config.js.
+Para alterar, edite assets/js/config.js e informe apenas dígitos, por exemplo:
+window.REALPLAS_CONFIG = { whatsappNumber: '5511999999999' };
+
+CONTATO
+Telefones: (11) 5444-295 | (11) 95272-6044
+E-mail: contato@realplasindustria.com.br
+Endereço: R Espírito Santo, 470 - Chácara do Solar I (Fazendinha), Santana de Parnaíba - SP
+
+PREVIEW LOCAL
+Existe uma versão separada preparada para abrir diretamente no Windows via index.html.
+
+VERSÃO LOCAL: abra index.html diretamente no navegador. O formulário valida localmente, mas o envio real depende de PHP na hospedagem.
